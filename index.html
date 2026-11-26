@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild Step</title>
+    <link rel="icon" href="assests/imgs/logo.png">
+    <link rel="stylesheet" href="assests/style/style.css">
+    <link rel="stylesheet" href="assests/style/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Start Landing -->
+
+    <section class="landing">
+        <div class="videoBG">
+            <video autoplay muted playsinline loop class="background">
+                <source src="assests/videos/Landing.mp4">
+            </video>
+        </div>
+        <div class="navbar">
+            <div class="logo">
+                <img src="assests/imgs/logo.png" alt="Logo">
+            </div>
+            <div class="nav">
+                <i class="fa-solid fa-list-ul" onclick="OpenList()"></i>
+                <ul id="list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li class="signupBtn"><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="content">
+            <h1>Your Next <span>Adventure</span></h1>
+            <h1>Sarts With One <span>Step</span></h1>
+            <p>Join our hiking team and explore forests and mountains</p>
+            <p>with people who <i class="fa-regular fa-heart"></i> nature</p>
+            <div class="buttons">
+                <button class="SeeMoreBtn"><a href="#about">See More</a></button>
+                <button class="JoinUsBtn"><a href="signup.html">JOIN US</a></button>
+            </div>
+        </div>
+        <button class="ContactBtn"><a href="#contact">Contact Us <i class="fa-solid fa-arrow-turn-down"></i></a></button>
+    </section>
+
+    <!-- End Landing -->
+
+    <!-- Start about -->
+
+    <section class="about" id="about">
+        <div class="title">
+            <h1>About Us</h1>
+        </div>
+        <div class="content">
+            <div class="image">
+                <img src="assests/imgs/about.jpg" alt="People Hiking">
+            </div>
+            <div class="description">
+                <h3>We live for the moments that take your breath away</h3>
+                <p>At Wild Step, we are a crew of certified guides, seasoned explorers, and outdoor enthusiasts dedicated to taking you off the beaten path. Whether we are scaling rugged peaks, navigating wild rivers, or trekking through remote landscapes, our mission is simple: to turn the world's wildest places into your next great story.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- End about -->
+
+    <!-- Start Gallery -->
+
+    <section class="gallery" id="gallery">
+        <div class="title">
+            <h1>Our Gallery</h1>
+        </div>
+        <div class="images">
+                <img src="assests/imgs/gallery1.jpeg" alt="" class="top">
+                <img src="assests/imgs/gallery2.jpeg" alt="" class="top">
+                <img src="assests/imgs/gallery3.jpeg" alt="" class="top">
+                <img src="assests/imgs/gallery4.jpeg" alt="">
+                <img src="assests/imgs/gallery5.jpeg" alt="">
+                <img src="assests/imgs/gallery6.jpeg" alt=""> 
+        </div>
+    </section>
+
+    <!-- End Gallery -->
+
+    <!-- Start Contact -->
+
+    <section class="contact" id="contact">
+        <div class="title">
+            <h1>Contcat Us</h1>
+        </div>
+        <div class="content">
+            <div class="image">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <form>
+                <label for="name">Name</label>
+                <input type="name" name="" placeholder="Enter Your Name" required class="name">
+                <label for="email">E-Mail</label>
+                <input type="email" name="" placeholder="Enter Your E-mail" required class="email">
+                <label for="message">Message</label>
+                <input type="text" name="" placeholder="Enter Your Message" required class="message">
+                <input type="submit" value="Submit" class="submit">
+            </form>
+        </div>
+    </section>
+
+    <!-- End Contact -->
+
+    <!-- Start Footer -->
+
+    <footer>
+        <div class="social">
+            <img src="assests/imgs/logo.png" alt="logo">
+            <div class="links">
+                <p>We Are Social</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/?lang=en" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">
+            &copy; 2026 Wild Step All Right Reserved
+        </p>
+        <div class="names">
+            <p>Made By</p>
+            <p>Sahar Horani</p>
+            <p>Sidra Nasta</p>
+            <p>Antranek Jarkezian</p>
+        </div>
+    </footer>
+
+    <!-- End Footer -->
+    <script>
+        let List = document.getElementById('list');
+        function OpenList(){
+            if(List.style.display == "block"){List.style.display = "none";}
+            else {List.style.display = "block";}
+        }
+    </script>
+</body>
+</html>
